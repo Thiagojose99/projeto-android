@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+:root{
+    --fonte-titulo: 'Bebas Neue', cursive;
+}
+body{
+    text-align: center;
+    margin: 0px;
+    background-color: rgb(185, 163, 135);
+    
+}
+/*Cabeçario   */
+.cab{
+    background-image: linear-gradient(#04D939,#03A63C,#027333);
+    margin: 0px;
+    padding-top: 40px;
+    box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.541);
+}
+/* Titulo do csbeçsrio   */
+h1{
+    font-family: var(--fonte-titulo);
+    margin-top: 0px;
+    paddding-top: 100px;
+    color: white;
+    text-shadow: 6px 10px 6px rgba(0, 0, 0, 0.452);
+    text-transform: uppercase;
+    
+}/* Paragrafo do cabeçario   */
+.titulo{
+    color: white;
+}
+/*   link */
+nav li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    display: inline-block;
+    padding: 10px 10px 10px 10px;
+
+}
+nav a:hover{
+    text-decoration: underline;
+    font-size: 17px;
+    font-weight: 900;
+    transition-duration: 0.5s;
+    background-color: #4eb367;
+    color: darkgreen;
+    border-radius: 5px;
+}
+nav li {
+    display: inline;
+    
+}
+nav{
+
+text-align: left;
+}
+/* Main */
+
+@font-face {
+    font-family: "android";
+    src: url("fonte/idroid.otf") format("opentype");
+}
+div{
+    box-shadow: 0px 5px 6px rgba(0, 0, 0, 0.562);
+}
+.primeiro{
+    background-color: white;
+    margin: 0px 10px 10px;
+    padding: 10px 10px 10px;
+}
+.primeiro a{
+    text-decoration: none;
+    color: green;
+}
+.paragrafo{
+    color: black;
+    margin: 0px;
+    padding: 10px 10px 10px;
+}
+.primeiro h2{
+    margin: 0px;
+    text-align: left;
+    
+    font-family: "android", sans-serif;
+    font-size: 20px;
+    color: darkgreen;
+}
+.primeiro h3{
+    margin: 0px;
+    text-align: left;
+    background-image: linear-gradient(to right,#549254,transparent);
+    font-family: "android", sans-serif;
+    font-size: 18px;
+    color: darkgreen;
+}
+
+.primeiro p{
+    margin:10px 0px 10px 0px;
+    text-align: left;
+    font-family: "Arial", sans-serif;
+    font-size: 16px;
+    color: black;    
+    text-align: justify;
+    /*line-height: 16px;/* aumenta o espaçamento entre as linhas para melhorar a legibilidade */
+}
+main{
+    margin: auto;
+    min-width: 350px;
+    max-width: 800px;
+}
+
+.primeiro img{
+    max-width: 100%;  /* impede que a largura ultrapasse a div */
+    max-height: 100%; /* impede que a altura ultrapasse a div */
+    height: auto;     /* mantém proporção */
+}.primeiro iframe{
+    max-width: 100%;
+    max-height: 100%;
+}
+div section h3{
+    font-size: 18px;
+    font-family: "Arial", sans-serif;
+}
+div section li {
+    text-decoration: none;
+    text-align: left;
+    list-style-type: none;
+    padding-left: 10px;
+}
+.divfinal {
+   margin-top: 10px;
+    background-color: white;
+    margin: -17px 10px 10px;
+    box-shadow: -2px -2px 0px rgba(0, 0, 0, 0.377);
+}
+div section{
+    background-color: rgb(108, 199, 108);
+    border-radius: 10px;
+    margin:  10px 10px 13px 11px;
+}
+  ul{
+    columns: 2;
+}
+
+.divfinal h3{
+    background-color: #027333;
+    padding: 5px 10px 5px 10px;
+    border-radius: 10px 10px 0px 0px;
+}
